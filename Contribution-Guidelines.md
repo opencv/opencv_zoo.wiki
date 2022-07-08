@@ -15,3 +15,5 @@ We are in favor of of models that are popular and in great demands, compact and 
 - A yaml config for benchmarking. You can find many of those in [benchmark/config](https://github.com/opencv/opencv_zoo/tree/master/benchmark/config).
 - The quantized model. We use Intel's Neural Compressor and ONNXRUNTIME to perform post-training static quantization. Go to https://github.com/opencv/opencv_zoo/tree/master/tools/quantize for more details.
 - (optional) Evaluation scripts if applicable. Visit https://github.com/opencv/opencv_zoo/tree/master/tools/eval for more details.
+
+After we review your pull request, we will benchmark your model on our hardware and results will be updated to [the table in `README.md`](https://github.com/opencv/opencv_zoo#models--benchmark-results).
