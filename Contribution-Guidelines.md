@@ -17,3 +17,16 @@ We are in favor of of models that are popular and in great demands, compact and 
 - (optional) Evaluation scripts if applicable. Visit https://github.com/opencv/opencv_zoo/tree/master/tools/eval for more details.
 
 After we review your pull request, we will benchmark your model on our hardware and results will be updated to [the table in `README.md`](https://github.com/opencv/opencv_zoo#models--benchmark-results).
+
+## Before merge
+
+Contributor should squash commits into one before merge. Following is an example of squashing commits:
+
+```shell
+# suppose you have 8 commits in total in your pull request
+cd $your_opencv_zoo
+git rebase -i HEAD~8
+# an instruction window will pop up. Leave the first commit as pick, and set others to squash. Save and exit.
+# another window for commit message will pop up. You could leave as-is or reword a proper commit message. Save and exit.
+git push -f
+```
